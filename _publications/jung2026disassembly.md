@@ -2,7 +2,7 @@
 layout: pub_detail
 title: "Disassembly-Augmented Root Cause Analysis for C/C++ Segmentation Faults in SAP HANA"
 authors: "Jihoon Jung, Chansong You, Jingun Hong, Thomas Bach, Gabin An"
-booktitle: "41st IEEE/ACM International Conference on Automated Software Engineering (ASE'26) - To appear 🇩🇪"
+booktitle: "41st IEEE/ACM International Conference on Automated Software Engineering (ASE'26) 🇩🇪"
 year: 2026
 month: 2026-10
 track: "Industry Showcase"

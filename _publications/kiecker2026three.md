@@ -2,7 +2,7 @@
 layout: pub_detail
 title: "Is Three the Magic Number? An Empirical Evaluation of LLM-Based Repair Loops"
 authors: "Tobias Kiecker, Eik Reichmann, Hosung Kang, Gabin An, Lars Grunske"
-booktitle: "41st IEEE/ACM International Conference on Automated Software Engineering (ASE'26) - To appear 🇩🇪"
+booktitle: "41st IEEE/ACM International Conference on Automated Software Engineering (ASE'26) 🇩🇪"
 year: 2026
 month: 2026-10
 track: "NIER Track"

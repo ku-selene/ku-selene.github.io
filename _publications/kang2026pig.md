@@ -2,7 +2,7 @@
 layout: pub_detail
 title: "Pig: Leveraging Large Language Models for Python Library Migrations"
 authors: "Miryeong Kang, Wonseok Oh, Gabin An, Hakjoo Oh"
-booktitle: "ACM International Conference on the Foundations of Software Engineering (FSE'26) - To appear 🇨🇦"
+booktitle: "ACM International Conference on the Foundations of Software Engineering (FSE'26) 🇨🇦"
 year: 2026
 month: 2026-07
 track: "Research Track"
